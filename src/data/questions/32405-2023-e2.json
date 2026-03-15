@@ -1,0 +1,194 @@
+{
+  "paperId": "32405-2023-e2",
+  "subject": "32405",
+  "subjectName": "Literacy Writing",
+  "year": 2023,
+  "event": "Event 2",
+  "examPdfPath": "/caa-exam-prep/pdfs/32405-literacy-writing/2023/LitW-32405-Assessment-Event-2-Questions-Public-2023.pdf",
+  "schedulePdfPath": "/caa-exam-prep/pdfs/32405-literacy-writing/2023/LitW-32405-Assessment-Event-2-Assessment-Schedule-2023.pdf",
+  "passages": null,
+  "questions": [
+    {
+      "id": "32405-2023-e2-q1",
+      "number": "1",
+      "type": "written",
+      "text": "You have been given the opportunity to be a part of National Volunteer Week. Write an email to Anahera Quinn, the volunteering co-ordinator, to sign up and suggest a volunteering project you could work on. A volunteering project could be helping at an event, delivering meals or groceries, planting trees, visiting people, or something else that is needed in your local community.\n\nYou should:\n• introduce yourself\n• describe what you would like to volunteer to do in your community\n• explain why you think this is a good project to volunteer for.\n\n(Glossary: volunteer – a person who does something, especially for other people, willingly and without pay.)",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "150-250",
+      "markingCriteria": [
+        "Length: writing a minimum of 150 words",
+        "Ideas: providing information and details that are appropriate for your audience and purpose",
+        "Structure: organising your ideas clearly and appropriately, with a clear beginning, middle, and ending",
+        "Language choices: choosing words and sentences that are appropriate for your audience and purpose",
+        "Accuracy: using correct spelling, punctuation, and grammar"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2023-e2-q2",
+      "number": "2",
+      "type": "written",
+      "text": "Write an article for a school or community online magazine on ONE of the following topics.\n\nEither: Everyone should learn how to prepare and cook food. Do you agree? Disagree? Perhaps you can think of ideas for both sides.\n\n(Possible ideas: family and friends, health, creativity, cost, culture, time, safety, too hard, availability of ready-to-eat meals, busy lives, confidence, improvement, study skills, achievement, stress, out-of-school activities)\n\nOr: Homework is a waste of time. Do you agree? Disagree? Perhaps you can think of ideas for both sides.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "250-350",
+      "markingCriteria": [
+        "Length: writing a minimum of 250 words",
+        "Ideas: providing information and details that are appropriate for your audience and purpose",
+        "Structure: organising your ideas clearly and appropriately, with a clear beginning, middle, and ending",
+        "Language choices: choosing words and sentences that are appropriate for your audience and purpose",
+        "Accuracy: using correct spelling, punctuation, and grammar"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2023-e2-q3a",
+      "number": "3(a)",
+      "type": "multiple-choice",
+      "text": "The New Zealand Student Volunteer Army (SVA) is a nationwide volunteering movement started by Sam Johnson after the Christchurch earthquake in 2010.\n\nSelect the correct option to complete this sentence:\n\n'The success of the SVA [___] to the development of a volunteer programme for secondary schools.'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "has led"},
+        {"label": "B", "text": "has lead"},
+        {"label": "C", "text": "has leaded"},
+        {"label": "D", "text": "will have led"}
+      ],
+      "correctAnswer": "A",
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e2-q3b",
+      "number": "3(b)",
+      "type": "multiple-choice",
+      "text": "Select the correct option to complete this sentence:\n\n'Sam Johnson said, \"The students come up with the projects. We can guide them [___] we don't tell them what to do.\"'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "if"},
+        {"label": "B", "text": "or"},
+        {"label": "C", "text": "but"},
+        {"label": "D", "text": "also"}
+      ],
+      "correctAnswer": "C",
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e2-q3c",
+      "number": "3(c)",
+      "type": "multiple-choice",
+      "text": "Select the correct option to complete this sentence:\n\n'[___] students find volunteering quite challenging, working with people they have never met before can give them a sense of belonging within their communities.'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "Although"},
+        {"label": "B", "text": "However"},
+        {"label": "C", "text": "Whenever"},
+        {"label": "D", "text": "Otherwise"}
+      ],
+      "correctAnswer": "A",
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e2-q3d",
+      "number": "3(d)",
+      "type": "multiple-choice",
+      "text": "Select the correct option to complete this sentence:\n\n'One parent commented, \"We want to teach our teenagers [___] active, contributing citizens and making a difference to others.\"'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "to value"},
+        {"label": "B", "text": "has value"},
+        {"label": "C", "text": "were valued"},
+        {"label": "D", "text": "will have valued"}
+      ],
+      "correctAnswer": "A",
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e2-q3e",
+      "number": "3(e)",
+      "type": "multiple-choice",
+      "text": "Select the correct option to complete this sentence:\n\n'Another parent added, \"The beauty of the volunteering challenge [___] in what it draws out of the young people themselves.\"'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "lie"},
+        {"label": "B", "text": "lies"},
+        {"label": "C", "text": "laid"},
+        {"label": "D", "text": "lays"}
+      ],
+      "correctAnswer": "B",
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e2-q3f",
+      "number": "3(f)",
+      "type": "multiple-choice",
+      "text": "Select the correct option to complete this sentence:\n\n'Sam Johnson was named Young New Zealander of the Year [___] his leadership role in the SVA.'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "in recognising"},
+        {"label": "B", "text": "for recognising"},
+        {"label": "C", "text": "in recognition of"},
+        {"label": "D", "text": "for recognition in"}
+      ],
+      "correctAnswer": "C",
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e2-q3g",
+      "number": "3(g)",
+      "type": "multiple-choice",
+      "text": "Sam has now handed over the volunteering leadership role to Anahera Quinn, who said:\n\nSelect the answer that uses the CORRECT punctuation for this quote:",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "\"I'm looking forward to working with the SVA team the last few years have shown the importance of working together as a community we will continue to help students provide service and support to their communities.\""},
+        {"label": "B", "text": "\"I'm looking forward to working with the SVA team, the last few years have shown the importance of working together as a community, we will continue to help students provide service and support to their communities.\""},
+        {"label": "C", "text": "\"I'm looking forward to working with the SVA team. The last few years have shown the importance of working together as a community. We will continue to help students provide service and support to their communities.\""},
+        {"label": "D", "text": "\"I'm looking forward to working with the SVA team. The last few years have shown the importance of community, we will continue to help students provide service and support to their communities.\""}
+      ],
+      "correctAnswer": "C",
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e2-q3h",
+      "number": "3(h)",
+      "type": "multiple-choice",
+      "text": "One student said:\n\nSelect the answer that uses the CORRECT punctuation for this quote:",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "\"Volunteering helped us understand that you don't need to have money. To make an impact, on the environment, if you put your mind towards something, you can achieve it.\""},
+        {"label": "B", "text": "\"Volunteering helped us understand, that you don't need to have money to make an impact on the environment, if you put your mind towards something you can achieve it.\""},
+        {"label": "C", "text": "\"Volunteering helped us understand. That you don't need to have money to make an impact on the environment. If you put your mind towards something you can achieve it.\""},
+        {"label": "D", "text": "\"Volunteering helped us understand that you don't need to have money to make an impact on the environment. If you put your mind towards something, you can achieve it.\""}
+      ],
+      "correctAnswer": "D",
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    }
+  ],
+  "totalAutoMarkable": 8,
+  "totalQuestions": 10
+}

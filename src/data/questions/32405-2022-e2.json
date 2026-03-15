@@ -1,0 +1,160 @@
+{
+  "paperId": "32405-2022-e2",
+  "subject": "32405",
+  "subjectName": "Literacy Writing",
+  "year": 2022,
+  "event": "Event 2",
+  "examPdfPath": "/caa-exam-prep/pdfs/32405-literacy-writing/2022/LitW-32405-Assessment-Event-2-Questions-Public-2022.pdf",
+  "schedulePdfPath": null,
+  "passages": null,
+  "questions": [
+    {
+      "id": "32405-2022-e2-q1a",
+      "number": "1 (Option A)",
+      "type": "written",
+      "text": "OPTION A: READY FOR ADVENTURE\n\nAs part of a promotion, Aotearoa Adventures is providing free adventures for people in your community. Write a letter of application to Maria Jones, the owner of Aotearoa Adventures, to request a place in one of the following adventure programmes: Bush Adventure, Ocean Adventure, or City Adventure. The application could be for yourself, or on behalf of a family member who you think would benefit from the adventure experience.\n\nYou could include:\n• which programme you are applying for and why you chose that programme\n• some information about yourself (or the person you are applying for)\n• what you think you (or the person you are applying for) would gain from the adventure experience.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "150-250",
+      "markingCriteria": [
+        "Content: ideas/information relevant and appropriate for purpose and audience, with development and elaboration",
+        "Language: vocabulary, register, tone, sentence composition appropriate for purpose and audience with variety",
+        "Structure: text structures support reader understanding through logical sequencing, linking, and paragraphing",
+        "Accuracy: text conventions used with sufficient accuracy to communicate ideas clearly"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2022-e2-q2a",
+      "number": "2 (Option A)",
+      "type": "written",
+      "text": "OPTION A: READY FOR ADVENTURE\n\nWrite an article for your community newsletter about outdoor adventure programmes for young people.\n\nYou could include:\n• whether or not outdoor adventure programmes are worthwhile\n• what skills a young person might gain from them\n• what barriers might prevent young people from participating in them.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "250-350",
+      "markingCriteria": [
+        "Content: ideas/information elaborated with specific details, examples, or reasons that work together to assist reader understanding",
+        "Language: vocabulary, register, tone, sentence composition appropriate for purpose and audience with variety and interest",
+        "Structure: text structures clearly support the communication of ideas to the reader with coherence and cohesion; paragraphs are used",
+        "Accuracy: text conventions used with accuracy and control to communicate ideas clearly, concisely, and effectively"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2022-e2-q1b",
+      "number": "1 (Option B)",
+      "type": "written",
+      "text": "OPTION B: ARTS SPACE\n\nThere are some unused warehouse buildings in your community. The council is keen for them to be used for community activities. You and your friends would like to start up an arts space. Write a letter to the mayor asking if you can use one of the buildings to set up a space for music, dance, drama, painting, or another one of the arts.\n\nYou could include:\n• what sorts of activities you would like to have in the arts space (for example, programmes, events, or workshops)\n• the groups of people you hope will come along to the arts space\n• why you think the arts space will be a positive thing for the community.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "150-250",
+      "markingCriteria": [
+        "Content: ideas/information relevant and appropriate for purpose and audience, with development and elaboration",
+        "Language: vocabulary, register, tone, sentence composition appropriate for purpose and audience with variety",
+        "Structure: text structures support reader understanding through logical sequencing, linking, and paragraphing",
+        "Accuracy: text conventions used with sufficient accuracy to communicate ideas clearly"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2022-e2-q2b",
+      "number": "2 (Option B)",
+      "type": "written",
+      "text": "OPTION B: ARTS SPACE\n\nWrite an article for your community newsletter about young people and the arts.\n\nYou could include:\n• whether or not being involved in music, drama, dance, painting, or another one of the arts is worthwhile\n• what skills a young person might gain from being involved in the arts\n• what barriers might prevent young people from being involved in the arts.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "250-350",
+      "markingCriteria": [
+        "Content: ideas/information elaborated with specific details, examples, or reasons that work together to assist reader understanding",
+        "Language: vocabulary, register, tone, sentence composition appropriate for purpose and audience with variety and interest",
+        "Structure: text structures clearly support the communication of ideas to the reader with coherence and cohesion; paragraphs are used",
+        "Accuracy: text conventions used with accuracy and control to communicate ideas clearly, concisely, and effectively"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2022-e2-q3ai",
+      "number": "3(a)(i)",
+      "type": "written",
+      "text": "You have been asked to help a group of children from a local school write about the adventures they would like to go on.\n\nGeorge wrote:\n• 'i would like to visit a beach suitible for swimming'\n• 'i really want to go to a forrest'\n\nWrite George's two statements as ONE sentence and correct any punctuation, grammar, and spelling mistakes.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2022-e2-q3aii",
+      "number": "3(a)(ii)",
+      "type": "written",
+      "text": "Nitin wrote:\n• 'my dream is to go too a mountin'\n• 'i have never gone to one before'\n\nWrite Nitin's two statements as ONE sentence WITHOUT using the words and, or, so, or but. Correct any punctuation, grammar, and spelling mistakes.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2022-e2-q3aiii",
+      "number": "3(a)(iii)",
+      "type": "written",
+      "text": "DeShannon wrote:\n• 'why dont we go somewear more exciting'\n\nRewrite DeShannon's question, correcting any punctuation, grammar, and spelling mistakes.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2022-e2-q3b",
+      "number": "3(b)",
+      "type": "written",
+      "text": "Put the following sentences in the BEST order:\n\n1. This means you won't need wet weather gear, but you will need comfortable shoes.\n2. Tomorrow's programme has changed.\n3. Because of high winds, we will be going to indoor rock-climbing instead of kayaking.\n\nWrite the sentences in the correct order.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2022-e2-q3c",
+      "number": "3(c)",
+      "type": "written",
+      "text": "Rewrite the sentence, making it CLEAR that Liam was on the boat:\n\n'Liam phoned his friend on the boat.'",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2022-e2-q3d",
+      "number": "3(d)",
+      "type": "written",
+      "text": "Your friend has been accepted on an Adventure Programme and wants to send a thank you email to the organiser. She asks you to check it for her.\n\nthere is a session tomorrow night\nlearn how you can be more active\nbring long your mates\n\nOriginal email text:\n'thank you for accepting me on the programme my friend had a lot of fun I'm really looking forward to this oppertunity'\n\nRewrite the email, correcting any punctuation, grammar, and spelling mistakes.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    }
+  ],
+  "totalAutoMarkable": 0,
+  "totalQuestions": 10
+}

@@ -4,6 +4,7 @@ import Layout from './components/Layout'
 import HomePage from './pages/HomePage'
 import SubjectPage from './pages/SubjectPage'
 import PracticePage from './pages/PracticePage'
+import QuizPage from './pages/QuizPage'
 import ProgressPage from './pages/ProgressPage'
 import SettingsPage from './pages/SettingsPage'
 
@@ -20,6 +21,7 @@ export default function App() {
           <Route path="settings" element={<SettingsPage />} />
         </Route>
         <Route path="/practice/:paperId" element={<PracticePage />} />
+        <Route path="/quiz/:paperId" element={<QuizPage />} />
       </Routes>
     </BrowserRouter>
   )

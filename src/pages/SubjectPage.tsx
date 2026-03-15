@@ -90,14 +90,24 @@ export default function SubjectPage() {
                           </div>
                         )}
                       </div>
-                      <div className="shrink-0">
+                      <div className="shrink-0 flex items-center gap-2">
                         {isExam ? (
-                          <button
-                            onClick={() => navigate(`/practice/${paper.id}`)}
-                            className="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
-                          >
-                            {attempt ? 'Retry' : 'Practice'}
-                          </button>
+                          <>
+                            {paper.hasQuiz && (
+                              <button
+                                onClick={() => navigate(`/quiz/${paper.id}`)}
+                                className="px-3 py-2 rounded-lg bg-purple-600 hover:bg-purple-700 text-white text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2"
+                              >
+                                🧠 Quiz
+                              </button>
+                            )}
+                            <button
+                              onClick={() => navigate(`/practice/${paper.id}`)}
+                              className="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
+                            >
+                              {attempt ? 'Retry' : 'Practice'}
+                            </button>
+                          </>
                         ) : (
                           <a
                             href={paper.path}

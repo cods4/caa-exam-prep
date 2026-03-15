@@ -11,6 +11,8 @@ export interface Paper {
   label: string
   filename: string
   path: string
+  hasQuiz?: boolean
+  quizId?: string
 }
 
 export const papers: Paper[] = [
@@ -42,7 +44,9 @@ export const papers: Paper[] = [
     "type": "exam",
     "label": "2022 Event 1",
     "filename": "LitR-32403-Assessment-Event-1-Questions-Public-2022.pdf",
-    "path": "/caa-exam-prep/pdfs/32403-literacy-reading/2022/LitR-32403-Assessment-Event-1-Questions-Public-2022.pdf"
+    "path": "/caa-exam-prep/pdfs/32403-literacy-reading/2022/LitR-32403-Assessment-Event-1-Questions-Public-2022.pdf",
+    "hasQuiz": true,
+    "quizId": "32403-2022-e1"
   },
   {
     "id": "32403-2022-litr-32403-assessment-event-2-questions-public-2022",
@@ -362,7 +366,9 @@ export const papers: Paper[] = [
     "type": "exam",
     "label": "2022 Event 1",
     "filename": "LitW-32405-Assessment-Event-1-Questions-Public-2022.pdf",
-    "path": "/caa-exam-prep/pdfs/32405-literacy-writing/2022/LitW-32405-Assessment-Event-1-Questions-Public-2022.pdf"
+    "path": "/caa-exam-prep/pdfs/32405-literacy-writing/2022/LitW-32405-Assessment-Event-1-Questions-Public-2022.pdf",
+    "hasQuiz": true,
+    "quizId": "32405-2022-e1"
   },
   {
     "id": "32405-2022-litw-32405-assessment-event-2-questions-public-2022",
@@ -372,7 +378,9 @@ export const papers: Paper[] = [
     "type": "exam",
     "label": "2022 Event 2",
     "filename": "LitW-32405-Assessment-Event-2-Questions-Public-2022.pdf",
-    "path": "/caa-exam-prep/pdfs/32405-literacy-writing/2022/LitW-32405-Assessment-Event-2-Questions-Public-2022.pdf"
+    "path": "/caa-exam-prep/pdfs/32405-literacy-writing/2022/LitW-32405-Assessment-Event-2-Questions-Public-2022.pdf",
+    "hasQuiz": true,
+    "quizId": "32405-2022-e2"
   },
   {
     "id": "32405-2022-litw-32405-assessment-specifications-2022",
@@ -432,7 +440,9 @@ export const papers: Paper[] = [
     "type": "exam",
     "label": "2023 Event 1",
     "filename": "LitW-32405-Assessment-Event-1-Questions-Public-2023.pdf",
-    "path": "/caa-exam-prep/pdfs/32405-literacy-writing/2023/LitW-32405-Assessment-Event-1-Questions-Public-2023.pdf"
+    "path": "/caa-exam-prep/pdfs/32405-literacy-writing/2023/LitW-32405-Assessment-Event-1-Questions-Public-2023.pdf",
+    "hasQuiz": true,
+    "quizId": "32405-2023-e1"
   },
   {
     "id": "32405-2023-litw-32405-assessment-event-2-assessment-schedule-2023",
@@ -452,7 +462,9 @@ export const papers: Paper[] = [
     "type": "exam",
     "label": "2023 Event 2",
     "filename": "LitW-32405-Assessment-Event-2-Questions-Public-2023.pdf",
-    "path": "/caa-exam-prep/pdfs/32405-literacy-writing/2023/LitW-32405-Assessment-Event-2-Questions-Public-2023.pdf"
+    "path": "/caa-exam-prep/pdfs/32405-literacy-writing/2023/LitW-32405-Assessment-Event-2-Questions-Public-2023.pdf",
+    "hasQuiz": true,
+    "quizId": "32405-2023-e2"
   },
   {
     "id": "32405-2023-litw-32405-exemplars-2023",
@@ -692,7 +704,9 @@ export const papers: Paper[] = [
     "type": "exam",
     "label": "2022 Event 1",
     "filename": "Num-32406-Assessment-Event-1-Questions-Public-2022.pdf",
-    "path": "/caa-exam-prep/pdfs/32406-numeracy/2022/Num-32406-Assessment-Event-1-Questions-Public-2022.pdf"
+    "path": "/caa-exam-prep/pdfs/32406-numeracy/2022/Num-32406-Assessment-Event-1-Questions-Public-2022.pdf",
+    "hasQuiz": true,
+    "quizId": "32406-2022-e1"
   },
   {
     "id": "32406-2022-num-32406-assessment-event-2-marking-schedule",

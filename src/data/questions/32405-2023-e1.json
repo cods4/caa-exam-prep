@@ -1,0 +1,230 @@
+{
+  "paperId": "32405-2023-e1",
+  "subject": "32405",
+  "subjectName": "Literacy Writing",
+  "year": 2023,
+  "event": "Event 1",
+  "examPdfPath": "/caa-exam-prep/pdfs/32405-literacy-writing/2023/LitW-32405-Assessment-Event-1-Questions-Public-2023.pdf",
+  "schedulePdfPath": "/caa-exam-prep/pdfs/32405-literacy-writing/2023/LitW-32405-Assessment-Event-1-Assessment-Schedule-2024.pdf",
+  "passages": null,
+  "questions": [
+    {
+      "id": "32405-2023-e1-q1",
+      "number": "1",
+      "type": "written",
+      "text": "YOUR ADVICE IS NEEDED!\n\nYou belong to an online support forum where young people write in to ask for advice. Write a respectful response to ONE of these people. This could include acknowledging the problem, giving some guidance, and finishing positively.\n\nPlan your writing, and check and edit your writing so it is clear for your reader.\n\nChoose ONE of the following forum posts to respond to:\n\nCharlie: 'My two best friends have had an argument and aren't speaking to each other. I feel caught in the middle. What should I do?'\n\nTia: 'I can't fall asleep at night until it's really late, then I have trouble getting up in the morning to be on time. Any advice on how I can sleep better?'\n\nAli: 'We moved to a new town and I'm going to start a new school next week. I won't know anyone and feel really nervous. Any advice?'",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "150-250",
+      "markingCriteria": [
+        "Length: writing a minimum of 150 words",
+        "Ideas: providing information and details that are appropriate for your audience and purpose",
+        "Structure: organising your ideas clearly and appropriately, with a clear beginning, middle, and ending",
+        "Language choices: choosing words and sentences that are appropriate for your audience and purpose",
+        "Accuracy: using correct spelling, punctuation, and grammar"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2023-e1-q2",
+      "number": "2",
+      "type": "written",
+      "text": "NOMINATE YOUR EVERYDAY HERO\n\nYour local community is hosting the Everyday Hero Awards. A hero is someone you admire and respect.\n\nChoose someone who you think deserves an Everyday Hero award. The person you choose could be someone from your family, community, or school.\n\nWrite to the awards committee to convince them that the person you have chosen is special and should be given an award.\n\nPlan your writing, and check and edit your writing so it is clear for your reader.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "250-350",
+      "markingCriteria": [
+        "Length: writing a minimum of 250 words",
+        "Ideas: providing information and details that are appropriate for your audience and purpose",
+        "Structure: organising your ideas clearly and appropriately, with a clear beginning, middle, and ending",
+        "Language choices: choosing words and sentences that are appropriate for your audience and purpose",
+        "Accuracy: using correct spelling, punctuation, and grammar"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2023-e1-q3a",
+      "number": "3(a)",
+      "type": "multiple-choice",
+      "text": "What punctuation should end the following sentence?\n\n'How quickly can you finish your homework [___]'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "."},
+        {"label": "B", "text": ".\""},
+        {"label": "C", "text": "?\""},
+        {"label": "D", "text": "\"?"}
+      ],
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e1-q3b",
+      "number": "3(b)",
+      "type": "multiple-choice",
+      "text": "Where should the apostrophe go in this sentence?\n\n'Some drivers ideas about road rules are very different.'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "drivers'"},
+        {"label": "B", "text": "driver's"},
+        {"label": "C", "text": "rule's"},
+        {"label": "D", "text": "rules'"}
+      ],
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e1-q3c",
+      "number": "3(c)",
+      "type": "multiple-choice",
+      "text": "Which word is needed to complete this sentence?\n\n'The shop keeper said he would get a refund if the computer was not to his complete [___].'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "satisfy"},
+        {"label": "B", "text": "satisfied"},
+        {"label": "C", "text": "satisfaction"},
+        {"label": "D", "text": "satisfactory"}
+      ],
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e1-q3d",
+      "number": "3(d)",
+      "type": "multiple-choice",
+      "text": "Which sentence is correct?",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "Pari and Janey are competing to see who is the best goal shooter."},
+        {"label": "B", "text": "Pari and Janey is competing to see who are the best goal shooter."},
+        {"label": "C", "text": "Pari and Janey was competing to see who is the best goal shooter."},
+        {"label": "D", "text": "Pari and Janey were competing to see who were the best goal shooter."}
+      ],
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e1-q3e",
+      "number": "3(e)",
+      "type": "multiple-choice",
+      "text": "Which word completes the following sentence?\n\n'We need to work more quickly because [___] running out of time.'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "wear"},
+        {"label": "B", "text": "we're"},
+        {"label": "C", "text": "were"},
+        {"label": "D", "text": "where"}
+      ],
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e1-q3f",
+      "number": "3(f)",
+      "type": "multiple-choice",
+      "text": "Which sentence is correct?",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "Your so good at writing you're own songs."},
+        {"label": "B", "text": "You're so good at writing you're own songs."},
+        {"label": "C", "text": "You're so good at writing your own songs."},
+        {"label": "D", "text": "Your so good at writing your own songs."}
+      ],
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e1-q3g",
+      "number": "3(g)",
+      "type": "multiple-choice",
+      "text": "Which word completes the following sentence?\n\n'I did not go to work today [___] I was too ill to get up.'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "so"},
+        {"label": "B", "text": "but"},
+        {"label": "C", "text": "because"},
+        {"label": "D", "text": "although"}
+      ],
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e1-q3h",
+      "number": "3(h)",
+      "type": "multiple-choice",
+      "text": "Which sentence is correct?",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "While, they were washing the dishes, they practised singing the song for the concert."},
+        {"label": "B", "text": "While they were washing, the dishes, they practised singing the song for the concert."},
+        {"label": "C", "text": "While they were washing the dishes, they practised singing the song for the concert."},
+        {"label": "D", "text": "While they were washing the dishes, they practised singing, the song for the concert."}
+      ],
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e1-q3i",
+      "number": "3(i)",
+      "type": "multiple-choice",
+      "text": "Which word in the sentence is NOT needed?\n\n'The senior supervisor said that it was entirely essential that only young people could use the new playground.'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": "supervisor"},
+        {"label": "B", "text": "entirely"},
+        {"label": "C", "text": "young"},
+        {"label": "D", "text": "new"}
+      ],
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2023-e1-q3j",
+      "number": "3(j)",
+      "type": "multiple-choice",
+      "text": "Where is the best place in the sentence for the words ', especially the visit to Mt Ruapehu,'?\n\n'Everything that happened on the trip meant that it was the best week of the whole year.'",
+      "requiresDiagram": false,
+      "options": [
+        {"label": "A", "text": ", especially the visit to Mt Ruapehu, Everything that happened on the trip meant that it was the best week of the whole year."},
+        {"label": "B", "text": "Everything that happened on the trip, especially the visit to Mt Ruapehu, meant that it was the best week of the whole year."},
+        {"label": "C", "text": "Everything that happened on the trip meant that it was the best week, especially the visit to Mt Ruapehu, of the whole year."},
+        {"label": "D", "text": "Everything that happened on the trip meant that it was the best week of the whole year, especially the visit to Mt Ruapehu,."}
+      ],
+      "correctAnswer": null,
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    }
+  ],
+  "totalAutoMarkable": 10,
+  "totalQuestions": 12
+}

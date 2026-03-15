@@ -1,0 +1,175 @@
+{
+  "paperId": "32405-2022-e1",
+  "subject": "32405",
+  "subjectName": "Literacy Writing",
+  "year": 2022,
+  "event": "Event 1",
+  "examPdfPath": "/caa-exam-prep/pdfs/32405-literacy-writing/2022/LitW-32405-Assessment-Event-1-Questions-Public-2022.pdf",
+  "schedulePdfPath": "/caa-exam-prep/pdfs/32405-literacy-writing/2022/LitW-32405-Assessment-Event-1-Marking-Schedule-2022.pdf",
+  "passages": null,
+  "questions": [
+    {
+      "id": "32405-2022-e1-q1a",
+      "number": "1 (Option A)",
+      "type": "written",
+      "text": "OPTION A: LET'S GET ACTIVE\n\nFewer young people are involved in sport now than in the past. Community leaders working on the Let's Get Active campaign have asked you for your thoughts on this issue. Your thoughts will be shared with teachers, coaches, and other people involved in supporting young people in playing sport. Explain your views on this issue.\n\nYou could include:\n• why fewer young people play sport\n• whether or not this is a problem\n• what could be done to encourage more young people to be active.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "250-350",
+      "markingCriteria": [
+        "Content: ideas/information elaborated with specific details, examples, or reasons that work together to assist reader understanding",
+        "Language: vocabulary, register, tone, sentence composition appropriate for purpose and audience with variety and interest",
+        "Structure: text structures clearly support the communication of ideas to the reader with coherence and cohesion; paragraphs are used",
+        "Accuracy: text conventions used with accuracy and control to communicate ideas clearly, concisely, and effectively"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2022-e1-q2a",
+      "number": "2 (Option A)",
+      "type": "written",
+      "text": "OPTION A: LET'S GET ACTIVE\n\nAs thanks for your help with the Let's Get Active campaign, you are given a $250 voucher for sports gear and $1000 to donate to a community organisation of your choice that encourages young people to be active. Write a thank-you email to the Let's Get Active co-ordinator, Moana Jones.\n\nYou could include:\n• what you want to purchase with your voucher\n• which organisation you have chosen to receive the $1000 donation\n• why you chose that organisation\n• how this donation will make a positive contribution to the community.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "100-200",
+      "markingCriteria": [
+        "Content: ideas/information developed with specific details, examples, or reasons that assist reader understanding",
+        "Language: vocabulary, register, tone, sentence composition work effectively for purpose and audience",
+        "Structure: text structures clearly support communication with overall coherence and cohesion; paragraphs are used",
+        "Accuracy: range of text conventions used with accuracy to communicate clearly, concisely, and effectively"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2022-e1-q1b",
+      "number": "1 (Option B)",
+      "type": "written",
+      "text": "OPTION B: LOOKING AFTER OUR ENVIRONMENT\n\nYou have been asked to write an article for your community newspaper about how you think your local environment could be improved (for example, air or water quality, pollution, or pest control).\n\nYou could include:\n• why this is something that could be improved\n• what needs to be done to improve it\n• how it would benefit the community.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "250-350",
+      "markingCriteria": [
+        "Content: ideas/information elaborated with specific details, examples, or reasons that work together to assist reader understanding",
+        "Language: vocabulary, register, tone, sentence composition appropriate for purpose and audience with variety and interest",
+        "Structure: text structures clearly support the communication of ideas to the reader with coherence and cohesion; paragraphs are used",
+        "Accuracy: text conventions used with accuracy and control to communicate ideas clearly, concisely, and effectively"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2022-e1-q2b",
+      "number": "2 (Option B)",
+      "type": "written",
+      "text": "OPTION B: LOOKING AFTER OUR ENVIRONMENT\n\nA local company, Kotahi Builders, offers to build a playground or other facility (such as public toilets or a picnic and barbecue area) for your local neighbourhood. They are seeking input from locals about what would work best. Write an email to the manager of the business, Timoti Taylor, in which you:\n• thank him for supporting your neighbourhood\n• provide ideas about what sort of facility would work best\n• describe how this would benefit your neighbourhood.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": null,
+      "wordLimit": "100-200",
+      "markingCriteria": [
+        "Content: ideas/information developed with specific details, examples, or reasons that assist reader understanding",
+        "Language: vocabulary, register, tone, sentence composition work effectively for purpose and audience",
+        "Structure: text structures clearly support communication with overall coherence and cohesion; paragraphs are used",
+        "Accuracy: range of text conventions used with accuracy to communicate clearly, concisely, and effectively"
+      ],
+      "marks": null
+    },
+    {
+      "id": "32405-2022-e1-q3ai",
+      "number": "3(a)(i)",
+      "type": "written",
+      "text": "You have been asked to help a group of young children write about their views on sport and being active.\n\nBaani wrote:\n• 'i think you should compeat to win'\n• 'i think you should play fare'\n\nRewrite Baani's two statements as ONE sentence and correct any punctuation, grammar, and spelling mistakes.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": "I think you should compete to win, but I think you should play fair.",
+      "acceptableAnswers": [
+        "I think you should compete to win, but I think you should play fair.",
+        "Although I think you should compete to win, I think you should play fair."
+      ],
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2022-e1-q3aii",
+      "number": "3(a)(ii)",
+      "type": "written",
+      "text": "Harrison wrote:\n• 'did you lissen to you're team mates'\n\nRewrite Harrison's question and correct any punctuation, grammar, and spelling mistakes.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": "Did you listen to your teammates?",
+      "acceptableAnswers": [
+        "Did you listen to your teammates?",
+        "Did you listen to your team mates?"
+      ],
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2022-e1-q3aiii",
+      "number": "3(a)(iii)",
+      "type": "written",
+      "text": "Panetuku wrote:\n• 'i think sport are fun'\n• 'you can be outside with your freinds'\n\nRewrite Panetuku's two statements as ONE sentence WITHOUT using the words and, or, so, or but. Correct any punctuation, grammar, and spelling mistakes.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": "Sport is fun because you can be outside with your friends.",
+      "acceptableAnswers": [
+        "Sport is fun because you can be outside with your friends.",
+        "Because you can be outside with your friends, sport is fun."
+      ],
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2022-e1-q3b",
+      "number": "3(b)",
+      "type": "written",
+      "text": "Rewrite the following sentences in the BEST order:\n\n1. This makes it fun for everyone.\n2. Coaches and teachers should be good role models.\n3. They should make sure we know that the team is more important than winning.\n\nWrite the sentences in the correct order.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": "2, 3, 1 — Coaches and teachers should be good role models. They should make sure we know that the team is more important than winning. This makes it fun for everyone.",
+      "acceptableAnswers": null,
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2022-e1-q3c",
+      "number": "3(c)",
+      "type": "written",
+      "text": "Rewrite the sentence, making it CLEAR that Daniel should play more sport:\n\n'Daniel mentioned to Andrew that he should play more sport.'",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": "Daniel told Andrew that Daniel should play more sport.",
+      "acceptableAnswers": [
+        "Daniel told Andrew that Daniel should play more sport.",
+        "Daniel said to Andrew, 'I should play more sport.'"
+      ],
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    },
+    {
+      "id": "32405-2022-e1-q3d",
+      "number": "3(d)",
+      "type": "written",
+      "text": "Your young cousin is writing a notice to encourage people to come to the first session of the Let's Get Active campaign. He asks you to check it for him.\n\nthere is a session tomorrow night\nlearn how you can be more active\nbring long your mates\n\nRewrite the notice and correct any punctuation, grammar, and spelling mistakes.",
+      "requiresDiagram": false,
+      "options": null,
+      "correctAnswer": "There is a session tomorrow night. Learn how you can be more active. Bring along your mates.",
+      "acceptableAnswers": [
+        "There is a session tomorrow night. Learn how you can be more active. Bring along your mates.",
+        "There is a session tomorrow night where you can learn how to be more active, so bring along your mates."
+      ],
+      "wordLimit": null,
+      "markingCriteria": null,
+      "marks": 1
+    }
+  ],
+  "totalAutoMarkable": 0,
+  "totalQuestions": 10
+}
