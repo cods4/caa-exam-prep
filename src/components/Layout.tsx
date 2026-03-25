@@ -31,6 +31,7 @@ export default function Layout({ theme, setTheme }: Props) {
             <NavLink to="/subject/32405" className={navClass}>Writing</NavLink>
             <NavLink to="/subject/32406" className={navClass}>Numeracy</NavLink>
             <NavLink to="/progress" className={navClass}>Progress</NavLink>
+            <NavLink to="/about" className={navClass}>About</NavLink>
             <NavLink to="/settings" className={navClass}>Settings</NavLink>
           </nav>
           <button
